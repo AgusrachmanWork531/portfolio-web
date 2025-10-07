@@ -1,3 +1,19 @@
+:root {
+  --primary-bg: #ededed;
+  --secondary-bg: #fff;
+  --primary-header-bg: #00bfa5;
+  --secondary-header-bg: #f0f2f5;
+  --text-primary: #303030;
+  --text-secondary: #667781;
+  --accent-light: #00bfa5;
+  --accent-dark: #075e54;
+  --message-out-bg: #dcf8c6;
+  --message-in-bg: #fff;
+  --seperator-color: #e9edef;
+  --avatar-bg: #dfe5e7;
+  --system-message-bg: #e1f2fb;
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -5,9 +21,10 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: var(--primary-bg);
+  color: var(--text-primary);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+* {
+  box-sizing: border-box;
 }

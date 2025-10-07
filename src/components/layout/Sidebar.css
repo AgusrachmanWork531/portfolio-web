@@ -1,0 +1,36 @@
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  min-width: 300px;
+  max-width: 450px;
+  border-right: 1px solid var(--seperator-color);
+  background-color: var(--secondary-bg);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  background-color: var(--secondary-header-bg);
+  border-bottom: 1px solid var(--seperator-color);
+}
+
+.sidebar-header-actions {
+  margin-left: auto;
+}
+
+.sidebar-search {
+  padding: 8px 12px;
+  background-color: var(--secondary-header-bg);
+}
+
+.sidebar-search input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--secondary-bg);
+  font-size: 14px;
+}

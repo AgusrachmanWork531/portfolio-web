@@ -1,0 +1,30 @@
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  background-color: var(--secondary-header-bg);
+  border-left: 1px solid var(--seperator-color);
+}
+
+.chat-header-info {
+  margin-left: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header-name {
+  font-weight: 500;
+}
+
+.chat-header-status {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.chat-header-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 20px;
+  color: var(--text-secondary);
+}
